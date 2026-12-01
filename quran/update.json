@@ -1,7 +1,7 @@
 {
-    "packageName":  "tv.arifbuti.quran",
-    "versionCode":  20,
-    "versionName":  "1.3.12",
-    "size":  58328177,
-    "sha256":  "ee9168bedb604d092e7edaf259f98bc47f24808fcd7a009bdebb97f1e29c39c5"
+  "packageName": "tv.arifbuti.quran",
+  "versionCode": 22,
+  "versionName": "1.3.14",
+  "size": 60612731,
+  "sha256": "3706aacc67da03e985a2e0e1a4b3665b100360d507d94d2d35dc6e8604fcf647"
 }
